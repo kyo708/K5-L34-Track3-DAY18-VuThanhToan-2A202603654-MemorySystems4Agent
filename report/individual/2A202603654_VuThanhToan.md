@@ -2,7 +2,7 @@
 
 ## Thông tin và cách tái hiện
 
-- Họ và tên: Vu Thanh Toan
+- Họ và tên: Vũ Thanh Toàn
 - MSSV: 2A202603654
 - Link repo: https://github.com/kyo708/K5-L34-Track3-DAY18-VuThanhToan-2A202603654-MemorySystems4Agent
 - Commit code đã chạy để tạo log: `c5813b1` (Implement CP1-CP5). Log và báo cáo được commit sau, không đổi code.
